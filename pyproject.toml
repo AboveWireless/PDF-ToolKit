@@ -41,7 +41,7 @@ llm = [
 dev = [
   "openai>=2.21.0",
   "pydantic>=2.7.0",
-  "pytest>=8.0.0",
+  "pytest>=9.0.3",
   "pytest-qt>=4.4.0",
   "pyinstaller>=6.0.0",
 ]
