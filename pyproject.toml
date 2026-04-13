@@ -35,11 +35,11 @@ dependencies = [
 
 [project.optional-dependencies]
 llm = [
-  "openai>=2.21.0",
+  "openai>=2.31.0",
   "pydantic>=2.7.0",
 ]
 dev = [
-  "openai>=2.21.0",
+  "openai>=2.31.0",
   "pydantic>=2.7.0",
   "pytest>=8.0.0",
   "pytest-qt>=4.4.0",
